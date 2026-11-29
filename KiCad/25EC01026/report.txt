@@ -1,0 +1,8 @@
+Add R1 field 'KiLib_Generator' with value 'resistor/THT'.
+Add RV1 field 'KiLib_Generator' with value 'potentiometer/THT'.
+Add C1 field 'KiLib_Generator' with value 'capacitor/THT/other'.
+Change J2 pin 1 net label from 'POT_W' to 'unconnected-(J2-Pin_1-Pad1)'.
+Change J2 pin 2 net label from 'VIN' to 'unconnected-(J2-Pin_2-Pad2)'.
+Add J2 field 'KiLib_Generator' with value 'connector/pin_header_socket'.
+Add J1 field 'KiLib_Generator' with value 'terminal_block/Phoenix'.
+Add D1 field 'KiLib_Generator' with value 'LED/THT'.
