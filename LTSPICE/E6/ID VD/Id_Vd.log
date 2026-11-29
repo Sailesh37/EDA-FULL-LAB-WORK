@@ -1,0 +1,16 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/saileshningthoujam/Documents/LTspice/EDA Lab/E6/ID VD/Id_Vd.net
+Start Time: Wed Oct 28 17:53:02 2026
+solver = Normal
+Maximum thread count: 10
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.197 seconds.
+
+Files loaded:
+/Users/saileshningthoujam/Documents/LTspice/EDA Lab/E6/ID VD/Id_Vd.net
+/Users/saileshningthoujam/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/cmp/standard.mos
+/Users/saileshningthoujam/Documents/LTspice/EDA Lab/E6/ID VD/65nm_bulk_organized.pm
+
